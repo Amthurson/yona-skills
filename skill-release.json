@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "skill": "yona-supplier-catalog",
-  "version": "0.3.3",
+  "version": "0.3.4",
   "repository": "https://github.com/Amthurson/yona-skills.git",
   "stableBranch": "main",
   "compatibility": {
@@ -9,6 +9,7 @@
     "baseline": "Complete source attributes in specification, maximum 2000 UTF-16 units",
     "attributes-v1": "Independent attributes only on verified compatible servers, maximum 4000 UTF-16 units",
     "updatesChangeServer": false,
-    "publication-v1": "Reviewed public projection tools require a matching company server/client upgrade, saved main image and faithful English/Brazilian-Portuguese/Spanish product translations. Skill updates alone do not enable publication."
+    "publication-v1": "Reviewed public projection tools require a matching company server/client upgrade, saved main image and faithful English/Brazilian-Portuguese/Spanish product translations. Skill updates alone do not enable publication.",
+    "gallery-v1": "Ordered product gallery tools require a matching server and employee client upgrade; existing main-image clients remain supported. Skill update alone does not enable galleries."
   }
 }
