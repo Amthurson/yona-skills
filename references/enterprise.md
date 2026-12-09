@@ -6,6 +6,8 @@
 
 ## 连接
 
+批次开始及中断续办时，先按[连接与续办](continuity.md)确认公司写入端和续期能力。网站的只读副本不是录入入口，其权限同步状态不能替代公司MCP回读。优先使用已配置的原生MCP，不在录入循环里重新执行登录、Git更新或安装脚本。
+
 已运行公司生成的员工安装包时，直接使用已配置的 `yona_enterprise` MCP；安装包自带独立 Python、企业 CA 和本人私有会话，无需再按下文手工新建配置或安装 Python。会话过期可在员工包目录重新运行 `setup-employee.ps1`，只以本人芋道账号重新登录，其他 MCP 配置保留。首次使用仍需在实际 Codex 新会话中确认工具可见。
 
 安装工具包需要 Python 3.11+。复制 `enterprise-config.example.json` 到私有配置目录，设置真实 `base_url`、实际租户 ID、`session_file` 绝对路径。服务器本机使用安装器实际打印的 loopback 入口，不猜测 8081 的绑定。员工电脑使用公司提供的 HTTPS 入口和公有 CA 文件，配置 `ca_file` 绝对路径；证书链及服务地址必须验证，不关闭 TLS 校验。默认只读，用户授权维护时设 `write_enabled=true`。

@@ -2,13 +2,14 @@
 name: yona-supplier-catalog
 description: 在 YONA 芋道通过 MCP 整理、导入或维护供应商、商品完整属性、主图和 SKU，核对前端搜索；或更新这套 YONA Skill。原始目录进 RAGFlow 时分别验收文档检索，保留来源与权限，不推定技术适配。
 metadata:
-  version: 0.3.4
+  version: 0.3.5
 ---
 
 # YONA 供应商与商品资料
 
 ## 操作路由
 
+- 长批次录入、中断、反复登录、权限同步过期或审批请求失效：先读[连接与续办](references/continuity.md)，区分公司写入端、查询副本和宿主审批；不要重录已成功的对象。
 - 更新 YONA Skill、查版本、切换 GitLab：读 [版本与更新](references/updates.md)。更新只改变规范，不升级公司/巴西服务、不修改 MCP 配置；之后回读当前 Skill 和本任务参考。
 - 商品、供应商、SKU 业务录入：读 [企业业务操作](references/enterprise.md) 和 [完整属性与搜索验收](references/product-quality.md)，使用员工已配置的 `enterprise_*` 工具。
 - 多张商品图：确认正式商品后读[图库维护](references/gallery.md)。先检查实际工具和服务能力；不能把反复替换主图当作保存了多张图片。
